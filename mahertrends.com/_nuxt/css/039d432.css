@@ -1,0 +1,14 @@
+.v-dialog {
+    border-radius: 0 !important;
+    border-radius: initial !important;
+    box-shadow: none !important
+}
+
+.v-input--is-disabled:not(.v-input--is-readonly) .v-icon.v-icon--disabled {
+    pointer-events: auto
+}
+
+.v-menu__content {
+    background: var(--v-secondary-lighten1) !important;
+    z-index: 10009 !important
+}

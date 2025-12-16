@@ -1,0 +1,22 @@
+.v-dialog {
+    border-radius: 0 !important;
+    border-radius: initial !important;
+    box-shadow: none !important
+}
+
+.v-input--is-disabled:not(.v-input--is-readonly) .v-icon.v-icon--disabled {
+    pointer-events: auto
+}
+
+.v-menu__content {
+    background: var(--v-secondary-darken2) !important;
+    z-index: 901 !important
+}
+
+.v-menu__content .v-list {
+    background: var(--v-secondary-darken1) !important
+}
+
+.shadow-dialog {
+    box-shadow: 3px 5px 8px -6px var(--v-primary-base), -4px -5px 8px -6px var(--v-primary-darken1) !important
+}
